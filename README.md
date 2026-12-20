@@ -52,7 +52,7 @@ Errors return JSON such as `{ "error": "Validation failed", "details": ["Title i
 You need Node.js 18 or newer. You do not need to install MongoDB.
 
 ```bash
-git clone <your-repo-link>
+git clone https://github.com/PriyankaLanka28/taskflow.git
 cd taskflow
 
 cd server
